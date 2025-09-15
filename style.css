@@ -1,0 +1,70 @@
+/* style.css */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #afe4f4;
+    }
+    .container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    form {
+    margin-bottom: 20px;
+    }
+    /* Basic button styling */
+    button {
+        background-color: #4a90e2;
+        color: white;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 14px;
+        margin: 2px;
+        transition: all 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #357abd; /* changes the button color to a darker blue when hovered over */
+        transform: translateY(-1px); /* moves the button up by 1px when hovered over, creates a little pop effect*/
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* adds a slight shadow to the button when hovered over*/
+    }
+
+    /* Complete button styling */
+    button[onclick="markTaskComplete(this)"] {
+        background-color: #28a745; /* changes the button color to a lighter green when not hovered over */
+    }
+
+    button[onclick="markTaskComplete(this)"]:hover {
+        background-color: #218838; /* changes the button color to a darker green when hovered over */
+    }
+
+    /* Remove button styling */
+    button[onclick="removeTask(this)"] {
+        background-color: #dc3545; /* changes the button color to a lighter red when not hovered over */
+    }
+
+    button[onclick="removeTask(this)"]:hover {
+        background-color: #c82333; /* changes the button color to a darker red when hovered over */
+    }
+
+    /* Table styling to make buttons more visible */
+    table {
+        width: 100%; /* makes the table take up 100% of the width of the page */
+        border-collapse: collapse; /* removes the space between the cells in the table */
+        margin-top: 20px; /* adds some space between the table and the top of the page */
+    }
+
+    th, td {
+        padding: 12px; /* adds some space between the text and the edges of the cells */
+        text-align: left; /* aligns the text to the left of the cells */
+        border-bottom: 1px solid #ddd; /* adds a light gray border to the bottom of the cells */
+    }
+
+
+    
